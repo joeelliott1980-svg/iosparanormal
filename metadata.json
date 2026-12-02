@@ -1,0 +1,6 @@
+{
+  "name": "Elliott Intelligence — AetherField",
+  "description": "High-frequency multi-sensor environmental telemetry, paranormal investigation logging, offline storage, and team cloud synchronization by Elliott Intelligence.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
